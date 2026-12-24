@@ -1,0 +1,9 @@
+target/
+keys/
+uploads/
+*.db
+.git/
+.idea/
+.vscode/
+docs/
+scripts/

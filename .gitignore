@@ -1,0 +1,78 @@
+# ===== Build output (Maven / Gradle) =====
+target/
+build/
+out/
+bin/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ===== Java =====
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ===== Eclipse / Spring Tools =====
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# ===== NetBeans =====
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ===== VS Code =====
+.vscode/
+
+# ===== macOS / Windows / Linux =====
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+
+# ===== Secrets and local config =====
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+*.pem
+*.key
+*.p12
+*.jks
+
+# ===== Runtime data =====
+# Uploaded documents (PDF/TXT) stored by the backend
+uploads/
+# SQLite database created at runtime (the test database goes only in the delivery ZIP)
+quiz_arena.db
+storage/
+# Local SQLite database files created at runtime
+*.db-journal
+*.db-wal
+*.db-shm
+logs/
+# JWT signing keys (created on first run, never committed)
+keys/

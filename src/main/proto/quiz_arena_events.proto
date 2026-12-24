@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "pt.isec.pd.quizarena.grpc";
+option java_multiple_files = true;
+option java_outer_classname = "QuizArenaEventsProto";
+
+service EventStreamService {
+  rpc SubscribeEvents (SubscribeRequest) returns (stream EventMessage) {}
+}
+
+message SubscribeRequest {}
+
+message EventMessage {
+  string eventType = 1;
+  string userEmail = 2;
+  string timestamp = 3;
+  string outcome = 4;
+  string details = 5;
+}

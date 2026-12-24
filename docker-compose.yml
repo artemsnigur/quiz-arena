@@ -1,0 +1,13 @@
+services:
+  backend:
+    build: .
+    container_name: quiz-arena
+    ports:
+      - "8080:8080"
+    volumes:
+      # keeps the SQLite database, the uploaded files and the JWT keys between restarts
+      - quiz-arena-data:/data
+    restart: unless-stopped
+
+volumes:
+  quiz-arena-data:
